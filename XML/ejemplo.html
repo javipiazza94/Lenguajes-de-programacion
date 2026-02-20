@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo HTML con CSS</title>
+    <style>
+        /* Estilos para el bloque 1 */
+        /* Los elementos se llaman por etiqueta, los id se llaman por # y las clases por .*/
+        #bloque1 {
+            background-color: #f2f2f2;
+            padding: 20px;
+            border: 1px solid #ccc;
+            margin: 20px;
+        }
+        h1 {
+            color: #333;
+            font-family: 'Courier New', monospace;
+            font-size: 34px;
+        }
+        .el {
+            font-size: 18px;
+            margin: 5px 0;
+            font-style: italic;
+            font-family: Georgia, serif;
+        }
+        /* Estilos para el botón y contador */
+        #bloque2 {
+            text-align: center;
+            margin: 20px;
+        }
+        button {
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div id="bloque1">
+        <h1>Titulo 1</h1>
+        <p class="el">Elemento 1</p>
+        <p class="el">Elemento 2</p>
+        <p class="el">Elemento 3</p>
+        <p class="el">Elemento 4</p>
+    </div>
+    <div id="bloque2">
+        <p>Elementos añadidos: <span id="contar">4</span></p>
+        <p>Este es un <span style="color: blue;">texto azul</span> dentro de un párrafo.</p>
+        <button id="anadir">Añadir elementos</button>
+    </div>
+    <script>
+        // Usamos JS para llamar a los elementos por id o class y añadir nuevos elementos o contar los que hay en nuevas funciones
+        document.getElementById("anadir").onclick = function(){
+            const bloque1 = document.getElementById("bloque1");
+            bloque1.innerHTML += '<p class="el">Nuevo elemento</p>';
+            const elementos = document.getElementsByClassName("el");
+            document.getElementById("contar").innerHTML = elementos.length;
+        }
+    </script>
+</body>
+</html>

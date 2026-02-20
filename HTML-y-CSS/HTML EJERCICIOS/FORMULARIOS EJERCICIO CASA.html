@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="get"> 
+        <b>Selecciona que tipo de musica prefieres</b>
+        <p>
+            <input type="checkbox" name = "Opcion 1"  checkbox> Spotify <br>
+            <input type="checkbox" name = "Opcion 2"  checked> Apple Music <br>
+            <input type="checkbox" name = "Opcion 3"  checkbox> Youtube Music <br>
+        </p> 
+    </form> 
+<hr>
+    <form method="get"> 
+        <h2>Sexo</h2>
+        <p>
+            <input type="checkbox" name = "sexo" checked> Hombre <br>
+            <input type="checkbox" name = "sexo" checkbox> Mujer
+        </p> 
+    </form>
+<hr> 
+<form method="get"> 
+    <h3>Que sueles usar para escuchar musica?</h3>
+    <p>
+        <select name="opciones">
+            <option value="1"> Radio  </option>
+            <option value="2"> Movil  </option>
+            <option value="3"> Ordenador  </option>
+        </select>
+    </p> 
+</form>
+<hr> 
+<form method="get", action="FORMULARIOS.html"> <!--Action envia los resultados--> 
+        <div>
+            <label for="nombre"> Nombre </label>  <!--Los for de los label se asocian a los id de los inputs-->
+            <input id="nombre" type="text" name = "nombre"  size="25"> 
+        </div>
+        <div>
+            <label for="contraseña"> Contraseña </label> 
+            <input id="contraseña" type="password" name="contraseña" size="22"> 
+        </div>
+        <p>
+            Comentario
+        </p>
+        <textarea name="comentario" id="4" cols="27" rows="10"></textarea> 
+        <hr> 
+<form method="get"> 
+    <fieldset>
+        <legend><h2>Datos personales</h2></legend>
+        <p>
+            Nombre: <input type="text" name = "nombre"  size="18"> 
+        </p>
+        <p>
+            Edad <input type="text" name="contraseña" size="5"> 
+        </p> 
+    </fieldset>
+    <fieldset>
+        <legend><h2>Datos de interes</h2></legend>
+        <p>
+            Estas casado? 
+            <input type="radio" name = "estado" value="Si"> Si 
+            <input type="radio" name = "estado" value="No"> No
+        </p>
+        <p>
+            Deportes 
+            <input type="radio" name = "sexo" value="h"> Ciclismo 
+            <input type="radio" name = "sexo" value="m"> Futbol
+            <input type="radio" name = "sexo" value="m"> Baloncesto
+        </p> 
+    </fieldset>
+        <input type="submit" value="ENVIAR">
+<hr>
+<form method="get"> 
+    <H1>Formulario de registro</H1>
+    <p>
+        Nombre: <input type="text" name = "nombre"  size="22"> 
+    </p>
+    <p>
+        Apellidos: <input type="text" name="Apellidos" size="25"> 
+    </p>
+        Sexo
+        <input type="radio" name = "sexo" value="H"> Hombre
+        <input type="radio" name = "sexo" value="M"> Mujer
+    </p>
+    <p>
+        Correo: <input type="text" name="Correo" size="25"> 
+    </p>
+    Poblacion
+    <p>
+        <select name="opciones">
+            <option value="1"> Alicante  </option>
+            <option value="2"> Almeria  </option>
+            <option value="3"> Albacete  </option>
+            <option value="4"> Barcelona  </option>
+            <option value="5"> Valencia  </option>
+            <option value="6"> Madrid  </option>
+            <option value="7"> Sevilla  </option>
+            <option value="8"> Tenerife  </option>
+            <option value="9"> Bilbao  </option>
+            <option value="10"> La Coruna  </option>
+            <option value="11"> Santander  </option>
+            <option value="12"> Zaragoza  </option>
+            <option value="13"> Las Palmas </option>
+            <option value="14"> Lerida  </option>
+            <option value="15"> Tarragona  </option>
+            <option value="16"> Mallorca  </option>
+            <option value="17"> Burgos  </option>
+            <option value="18"> Ciudad Real  </option>
+            <option value="19"> Toledo  </option>
+            <option value="20"> Badajoz  </option>
+            <option value="21"> Merida  </option>
+            <option value="22"> Leon  </option>
+            <option value="23"> San Sebastian  </option>
+            <option value="24"> Pamplona  </option>
+        </select>
+    </p> 
+    Descripcion <textarea name="comentario" id="4" cols="35" rows="5"></textarea> 
+    </p>
+    <p>
+    <input type="radio" name = "info" value="Si"> Deseo recibir informacion sobre novedades y ofertas <br>
+    <input type="radio" name = "condiciones" value="Si"> Declaro haber leido las condiciones generales del programa y la normativa sobre proteccion de datos
+    </p>
+    <hr> 
+    <form method="get"> 
+        <fieldset>
+        <b>Rellenar<b> 
+            
+        <p>
+            Nombre: <input type="text" name = "nombre"  size="22"> 
+        <p>
+            Apellidos: <input type="text" name="Apellidos" size="25"> 
+        </p>
+        <p>
+            Escoge un idioma
+        </p>
+        <p>
+            <input type="radio" name = "sexo" value="H"> Frances <br>
+            <input type="radio" name = "sexo" value="M"> Ingles <br>
+            <input type="radio" name = "sexo" value="M"> Aleman
+        </p>
+        </fieldset>
+        <fieldset>
+        Indique su Sexo
+        <p>
+            <select name="opciones">
+                <option value="1"> Hombre  </option>
+                <option value="2"> Mujer  </option>
+            </select>
+        </p>
+            <input type="radio" name = "Hombre" value="H"> Homnbre <br>
+            <input type="radio" name = "Mujer" value="M"> Mujer</p>
+            <input type="submit" value="ENVIAR"> 
+            <input type="reset" Value ="BORRAR">
+        </fieldset>
+</form>
+
+<hr>
+
+<form method="get"> 
+    <fieldset>
+    <b>Rellenar<b> 
+        <p>
+            Escoge una asignatura
+        </p>
+        <p>
+            <input type="radio" name = "asignatura" value="M"> Matematicas <br>
+            <input type="radio" name = "asignatura" value="L"> Lengua <br>
+            <input type="radio" name = "asignatura" value="C"> Conocimiento del Medio <br>
+            <input type="radio" name = "asignatura" value="E"> Educacion Fisica
+        </p>
+    <p>
+        Elige un editor
+    </p>
+    <p>
+        <input type="checkbox" name = "sexo" value="H"> Notepad <br>
+        <input type="checkbox" name = "sexo" value="M"> Emacs <br>
+        <input type="checkbox" name = "sexo" value="M"> Otro
+    </p> 
+    Descripcion <textarea name="comentario" id="4" cols="35" rows="5"></textarea> 
+    </p>
+    Indique el procesador
+    <p>
+        <select name="opciones">
+            <option value="1"> AMD  </option>
+            <option value="2"> Intel  </option>
+        </select>
+    </p>
+    <p>
+        <input type="submit" value="ENVIAR"> 
+        <input type="reset" Value ="BORRAR">
+    </p>
+    </fieldset>
+</form>
+<hr>
+<form method="get"> 
+    <fieldset>
+    <b>Completar<b>
+        <p>
+            DNI: <input type="text" name = "nombre"  size="22"> 
+        </p>
+        <p>
+            Apellidos: <input type="text" name="Apellidos" size="22"> 
+        </p>
+        <p>
+            Apellidos: <input type="text" name="Apellidos" size="22"> 
+        </p>
+        <p>
+            Telefono: <input type="text" name="Apellidos" size="22"> 
+        </p>
+        <p>
+            Que estas estudiando?
+        </p>
+        <p>
+            <input type="checkbox" name = "DAM" value="1"> DAM <br>
+            <input type="checkbox" name = "DAW" value="2"> DAW <br>
+            <input type="checkbox" name = "ASIE" value="3"> ASIR
+        </p> 
+        <p>
+            <select name="opciones">
+                <option value="1"> DAM  </option>
+                <option value="2"> DAW  </option>
+                <option value="3"> ASIR </option>
+            </select>
+        </p>
+    </p> 
+    Descripcion <textarea name="comentario" id="4" cols="35" rows="5"></textarea> 
+    </p>
+        <p>
+            <input type="submit" value="ENVIAR"> 
+            <input type="reset" Value ="BORRAR">
+        </p>
+    </fieldset> 
+</form> 
+
+<HR>
+
+    <form method="get"> 
+        <fieldset>
+            Seleccionar
+            <p>
+            Cual es su color favorito?
+            <p>
+                <input type="radio" name = "color" value="1"> Azul <br>
+                <input type="radio" name = "color" value="2"> Rojo <br>
+                <input type="radio" name = "color" value="3"> Verde <br>
+                <input type="radio" name = "color" value="4"> Amarillo <br>
+                <input type="radio" name = "color" value="5"> Rosa <br>
+                <input type="radio" name = "color" value="6"> Morado
+            </p>
+            <p>
+                Cual es su comida favorita?
+            </p>
+                <select name="opciones">
+                    <option value="1"> Lasana  </option>
+                    <option value="2"> Huevos fritos con patatas </option>
+                    <option value="3"> Espaguetis </option>
+                </select>
+            </p>
+        </fieldset>
+        <fieldset>
+            Deportes
+        <p>
+            Te gusta el futbol?
+        </p>
+        <p>
+            <input type="checkbox" name = "Si"  checkbox> Si<br>
+            <input type="checkbox" name = "No"  checkbox> No <br>
+        </p>
+        <p>
+            De que equipo eres?
+        </p>
+        <select name="opciones" size="3" multiple = "multiple">
+            <option value="1"> Real Betis  </option>
+            <option value="2"> Sevilla FC </option>
+            <option value="3"> FC Barcelona  </option>
+            <option value="4"> Real Madrid  </option>
+        </select>
+        <p>
+            <input type="submit" value="ENVIAR"> 
+            <input type="reset" Value ="BORRAR">
+        </p>
+        </fieldset> 
+    </form> 
+</body>
+</html>

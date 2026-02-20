@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="partidas">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="partida">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="folio" type="xs:string" />
+                            <xs:element name="cara" type="xs:string" />
+                            <xs:element name="id" type="xs:string" />
+                            <xs:element name="nombre" type="xs:string" />
+                            <xs:element name="texto">
+                                <xs:complexType mixed="true">
+                                    <xs:sequence>
+                                        <xs:element name="fecha">
+                                            <xs:complexType>
+                                                <xs:simpleContent>
+                                                    <xs:extension base="xs:string">
+                                                        <xs:attribute name="format" type="xs:date"
+                                                            use="required" />
+                                                    </xs:extension>
+                                                </xs:simpleContent>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="firma" type="xs:string" />
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<partidas >
+     <p:partida xmlns:p="Partida_1_de_bautismo">
+         <folio>13</folio>
+         <cara>c</cara>
+         <id>25</id>
+         <nombre>Mariano M. Herradon y Gomez</nombre>
+         <texto>
+             A los <fecha format="1900-12-04">cuatro días del mes de Diciembre del año mil novecientos</fecha>: Yo el infrascripto D. Restituto Mediero ??? de la inmediata Villa de la Higuera de las Dueñas con licencia de D. Esteban Candil Párroco de esta de Fresnedilla, partido judicial de Cebreros, Obispado y Provincia de Avila, bauticé solemnemente en esta Iglesia de la Purificación de Ntra Sra a un niño, que nació a las tres de la tarde del día veintiséis de Noviembre último, a quien puse por nombre Mariano, hijo legítimo de Fernando Martín Herradon y Fernandez, y de María de la Paz Gomez y Ortiz: nieto por línea paterna de Damián y Urbana, esta ya difunta: por la materna de Abdon y Micaela: fue su padrino Marcelino Martín Herradon, tío carnal del bautizado, a quien advertí cuanto previene el ritual romano, siendo testigos Cándido Jaro y Mariano Gomez, todos naturales y vecinos de esta Villa: y para que conste lo firmo con el Párroco fha ut supra = nuevecientos = Dueñas = enmendado = vale =
+         </texto>
+         <firma>Esteban Candil</firma>
+     </p:partida>
+ </partidas>
+ 
+ <!-- Declaracion de XML para que el procesador lo lea, y con su set de caracteres --> 
+    <!-- Anidados, case sensitive, no permite nº delante de las etiquetas ni espacios en blanco, estructura la info de manera uniforme -->
+    <!-- Contienen elementos (etiquetas), entidades (sustituyen simbolos para evitar fallos de lectura) y atributos -->
+    <!--Usamos prefijos para diferenciar etiquetas, y se definen mediante el atributo xslm:prefijo = "espacio de nombre"-->
+    <!--Usamos espacios de nombre para diferenciar de forma mas general, y prefijos para algo mas especifico y flexible-->

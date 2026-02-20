@@ -1,0 +1,10 @@
+<!ELEMENT partidas (partida)>
+<!ELEMENT partida (folio,cara,id,nombre,texto,firma)>
+<!ELEMENT folio (#PCDATA)>
+<!ELEMENT cara (#PCDATA)>
+<!ELEMENT id (#PCDATA)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT texto (#PCDATA|fecha)*>
+<!ELEMENT fecha (#PCDATA)>
+<!ATTLIST fecha format NMTOKEN #REQUIRED>
+<!ELEMENT firma (#PCDATA)>

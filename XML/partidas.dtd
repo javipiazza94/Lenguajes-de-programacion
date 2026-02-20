@@ -1,0 +1,11 @@
+﻿<!ELEMENT partidas (p:partida)>
+<!ELEMENT p:partida (folio, cara, id, nombre, texto, firma)>
+<!ELEMENT folio (#PCDATA)>
+<!ELEMENT cara (#PCDATA)>
+<!ELEMENT id (#PCDATA)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT texto (fecha)>
+<!ELEMENT fecha (#PCDATA)>
+<!ATTLIST fecha
+          format CDATA #REQUIRED>
+<!ELEMENT firma (#PCDATA)>

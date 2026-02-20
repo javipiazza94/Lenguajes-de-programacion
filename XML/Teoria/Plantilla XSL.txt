@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsl:stylesheet version="2.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+    <xsl:output method="xml" indent="yes"/>
+
+    <!-- Plantilla de coincidencia predeterminada: copia todo el contenido -->
+    <xsl:template match="@*|node()">
+        <xsl:copy>
+            <xsl:apply-templates select="@*|node()"/>
+        </xsl:copy>
+    </xsl:template>
+
+</xsl:stylesheet>
+
+
+
+Explicación:
+
+<?xml version="1.0" encoding="UTF-8"?>: Declaración XML estándar para especificar la versión y la codificación.
+
+<xsl:stylesheet>: Elemento raíz de la hoja de estilo XSLT.
+
+version="1.0": Versión de XSLT que estamos utilizando.
+
+xmlns:xsl="http://www.w3.org/1999/XSL/Transform": Espacio de nombres XML para XSLT.
+
+<xsl:output method="xml" indent="yes"/>: Configuración de salida que indica que el resultado debe ser un documento XML y que se debe aplicar sangría para una mejor legibilidad.
+
+<xsl:template match="@*|node()">: Esta es la plantilla de coincidencia predeterminada. Coincidirá con cualquier atributo o nodo en el documento de origen y copiará su contenido sin cambios.
+
+<xsl:copy>: Copia el elemento o atributo actual.
+
+<xsl:apply-templates select="@*|node()">: Llama recursivamente a las plantillas para procesar los atributos y los nodos hijos del elemento actual.
+
+Puedes personalizar esta plantilla según tus necesidades para realizar transformaciones específicas en tu documento XML de origen.

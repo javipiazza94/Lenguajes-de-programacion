@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\javip\\OneDrive\\Documents\\DOCUMENTOS\\INFORMATICA\\LENGUAJES\\C#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21A79B2E-0A98-430C-A48A-EE66361700DB}|CampeonesGS\\CampeonesGS.csproj|c:\\users\\javip\\onedrive\\documents\\documentos\\informatica\\lenguajes\\c#\\campeonesgs\\tablags.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21A79B2E-0A98-430C-A48A-EE66361700DB}|CampeonesGS\\CampeonesGS.csproj|solutionrelative:campeonesgs\\tablags.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{750FB9E3-AD17-4554-A1B0-03D474BB7756}|WebDriverScraperBaseLibrary\\WebDriverScraperBaseLibrary.csproj|c:\\users\\javip\\onedrive\\documents\\documentos\\informatica\\lenguajes\\c#\\webdriverscraperbaselibrary\\webdriverscraperbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{750FB9E3-AD17-4554-A1B0-03D474BB7756}|WebDriverScraperBaseLibrary\\WebDriverScraperBaseLibrary.csproj|solutionrelative:webdriverscraperbaselibrary\\webdriverscraperbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F4E1B0F-29E9-4AF7-BCD9-A36D3E37E4B9}|Clases\\Clases.csproj|c:\\users\\javip\\onedrive\\documents\\documentos\\informatica\\lenguajes\\c#\\clases\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F4E1B0F-29E9-4AF7-BCD9-A36D3E37E4B9}|Clases\\Clases.csproj|solutionrelative:clases\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebDriverScraperBase.cs",
+              "DocumentMoniker": "C:\\Users\\javip\\OneDrive\\Documents\\DOCUMENTOS\\INFORMATICA\\LENGUAJES\\C#\\WebDriverScraperBaseLibrary\\WebDriverScraperBase.cs",
+              "RelativeDocumentMoniker": "WebDriverScraperBaseLibrary\\WebDriverScraperBase.cs",
+              "ToolTip": "C:\\Users\\javip\\OneDrive\\Documents\\DOCUMENTOS\\INFORMATICA\\LENGUAJES\\C#\\WebDriverScraperBaseLibrary\\WebDriverScraperBase.cs",
+              "RelativeToolTip": "WebDriverScraperBaseLibrary\\WebDriverScraperBase.cs",
+              "ViewState": "AQIAAFsAAAAAAAAAAAA8wHUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-05T21:56:09.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TablaGS.cs",
+              "DocumentMoniker": "C:\\Users\\javip\\OneDrive\\Documents\\DOCUMENTOS\\INFORMATICA\\LENGUAJES\\C#\\CampeonesGS\\TablaGS.cs",
+              "RelativeDocumentMoniker": "CampeonesGS\\TablaGS.cs",
+              "ToolTip": "C:\\Users\\javip\\OneDrive\\Documents\\DOCUMENTOS\\INFORMATICA\\LENGUAJES\\C#\\CampeonesGS\\TablaGS.cs",
+              "RelativeToolTip": "CampeonesGS\\TablaGS.cs",
+              "ViewState": "AQIAAHsAAAAAAAAAAAAiwIkAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-05T21:54:30.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\javip\\OneDrive\\Documents\\DOCUMENTOS\\INFORMATICA\\LENGUAJES\\C#\\Clases\\Program.cs",
+              "RelativeDocumentMoniker": "Clases\\Program.cs",
+              "ToolTip": "C:\\Users\\javip\\OneDrive\\Documents\\DOCUMENTOS\\INFORMATICA\\LENGUAJES\\C#\\Clases\\Program.cs",
+              "RelativeToolTip": "Clases\\Program.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAkwBkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-05T21:53:37.024Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

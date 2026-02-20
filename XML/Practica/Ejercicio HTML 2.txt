@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Página de Deportes</title>
+</head>
+<body>
+    <header>
+        <h1>Noticias de Deportes</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#futbol">Fútbol</a></li>
+            <li><a href="#tenis">Tenis</a></li>
+            <li><a href="#baloncesto">Baloncesto</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="inicio">
+            <h2>Inicio</h2>
+            <p>Bienvenido a nuestra página de noticias de deportes.</p>
+        </section>
+        <section id="futbol">
+            <h2>Fútbol</h2>
+            <article>
+                <h3>Barcelona vs. Real Madrid</h3>
+                <p>El clásico del fútbol español se juega este fin de semana.</p>
+            </article>
+            <article>
+                <h3>Mundial de la FIFA</h3>
+                <p>Los preparativos para el próximo Mundial están en marcha.</p>
+            </article>
+        </section>  
+        <section id="tenis">
+            <h2>Tenis</h2>
+            <article>
+                <h3>Abierto de Estados Unidos</h3>
+                <p>El Abierto de Estados Unidos está en pleno desarrollo.</p>
+            </article>
+        </section>
+        <section id="baloncesto">
+            <h2>Baloncesto</h2>
+            <article>
+                <h3>NBA Finals</h3>
+                <p>Los equipos finalistas de la NBA se enfrentarán esta semana.</p>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Página de Deportes</p>
+    </footer>
+</body>
+</html>
+
+
+
+-----------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------
+
+EJERCICIOS 2 DE XPATH 
+-----------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------
+
+
+1. Selecciona el título principal de la página.
+
+2. Selecciona todos los enlaces de navegación en el menú.
+
+3. Selecciona el título "Abierto de Estados Unidos" en la sección de Tenis.
+
+4. Selecciona el primer artículo en la sección de Fútbol.
+
+5. Selecciona el segundo artículo en la sección de Fútbol.
+
+Selecciona todos los títulos de artículo en la sección de Baloncesto.
+
+Selecciona el contenido del pie de página.
+
+Selecciona todos los enlaces (a) dentro de los artículos en la sección de Fútbol.
+
+Selecciona el enlace "Baloncesto" en el menú de navegación.
+
+Selecciona el segundo título de sección (h2) en la página.

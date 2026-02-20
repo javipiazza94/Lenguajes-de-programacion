@@ -1,0 +1,19 @@
+XSLT (Extensible Stylesheet Language Transformations) es un lenguaje utilizado para transformar documentos XML en otros formatos, como XML, HTML, texto plano u otros documentos XML. XSLT se utiliza comúnmente para dar formato y estructura a los datos XML y para presentarlos en una forma más legible o útil para los usuarios.
+
+XSLT funciona a través de un proceso de "transformación", donde se toma un documento XML de entrada (conocido como "origen" o "source") y se aplica una "hoja de estilo" XSLT (también llamada "plantilla") al origen para producir un nuevo documento, que puede ser de un formato diferente o simplemente una versión transformada del documento original.
+
+Aquí hay algunas tareas comunes que se pueden realizar con XSLT:
+
+Transformación de XML a HTML: Puedes usar XSLT para tomar datos XML y generar una representación HTML para mostrar en un navegador web.
+
+Generación de informes: XSLT es útil para crear informes a partir de datos XML, lo que facilita la presentación de información en una forma legible y estructurada.
+
+Filtrado y selección de datos: Puedes utilizar XSLT para filtrar y seleccionar datos específicos de un documento XML, lo que permite extraer solo la información relevante.
+
+Agregación de datos: Puedes usar XSLT para combinar datos de múltiples fuentes XML en un solo documento.
+
+Ordenación y clasificación: XSLT te permite ordenar y clasificar datos XML según tus criterios.
+
+Validación y transformación de datos: Puedes validar datos XML y, al mismo tiempo, transformarlos en un formato requerido.
+
+XSLT se basa en reglas de coincidencia y plantillas, y utiliza una sintaxis especializada para describir cómo se debe realizar la transformación. Las hojas de estilo XSLT pueden ser escritas manualmente o generadas automáticamente por herramientas de diseño y desarrollo. En resumen, XSLT es una herramienta poderosa para manipular y presentar datos XML de manera flexible y personalizada.

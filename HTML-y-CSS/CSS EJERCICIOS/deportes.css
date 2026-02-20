@@ -1,0 +1,44 @@
+h1{
+    color:#D81E5B;
+}
+
+#inicio{
+    color: #6CD4FF;
+}
+
+#tenis{
+    color: #E3D26F;
+}
+
+#futbol{
+    color: #27187E;
+}
+
+#baloncesto{
+    color: #F0544F;
+}
+
+.clasico{
+    background-color: green;
+}
+
+.fondo{
+    background-image: url("https://thumbs.dreamstime.com/z/fondo-en-colores-pastel-del-color-de-agua-88961860.jpg");
+    background-position: center;
+    width: 200px;
+    height: 100px;
+}
+
+.tarjeta{
+border-style: solid;
+border-color: #27187E;
+border-width: 3px;
+}
+
+.encabezado{
+
+}
+
+.descripcion{
+
+}

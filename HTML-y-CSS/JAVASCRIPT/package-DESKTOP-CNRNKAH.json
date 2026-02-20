@@ -1,0 +1,17 @@
+{
+  "name": "pruebas_js",
+  "version": "1.0.0",
+  "description": "pruebas para jugar con javascript",
+  "main": "Prueba.js",
+  "scripts": {
+    "saludar": "node hola_mundo.js",
+    "inicar": "node Prueba.js",
+    "Variables": "node Variables.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "pruebas"
+  ],
+  "author": "Javier Puente Piazza",
+  "license": "ISC"
+}

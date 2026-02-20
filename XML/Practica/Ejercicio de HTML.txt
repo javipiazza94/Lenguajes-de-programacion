@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Página de la Fórmula 1</title>
+</head>
+<body>
+    <header>
+        <h1>Noticias de la Fórmula 1</h1>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#equipos">Equipos</a></li>
+            <li><a href="#pilotos">Pilotos</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="inicio">
+            <h2>Inicio</h2>
+            <p>Bienvenido a nuestra página de noticias de la Fórmula 1.</p>
+        </section>
+        
+        <section id="equipos">
+            <h2>Equipos</h2>
+            <ul>
+                <li><a href="#mercedes">Mercedes</a></li>
+                <li><a href="#ferrari">Ferrari</a></li>
+                <li><a href="#redbull">Red Bull Racing</a></li>
+            </ul>
+        </section>
+        
+        <section id="pilotos">
+            <h2>Pilotos</h2>
+            <ul>
+                <li><a href="#hamilton">Lewis Hamilton</a></li>
+                <li><a href="#vettel">Sebastian Vettel</a></li>
+                <li><a href="#verstappen">Max Verstappen</a></li>
+            </ul>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2023 Página de la Fórmula 1</p>
+    </footer>
+</body>
+</html>
+
+-----------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------
+
+EJERCICIOS 2 DE XPATH 
+-----------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------
+
+
+XPATH EJERCICIOS
+
+1. Selecciona el título principal de la página.
+	//title/text()
+
+2. Selecciona todos los enlaces de navegación en el menú.
+	//nav/ul/li/a[@href]
+
+3. Selecciona el enlace al equipo "Red Bull Racing" en la sección de Equipos.
+	//a[@href = "#redbull"]
+
+4. Selecciona el enlace al piloto "Lewis Hamilton" en la sección de Pilotos.
+	//a[@href = "#hamilton"]
+
+5. Selecciona el contenido del pie de página.
+	//footer/p/text()
+
+6. Selecciona todos los elementos de lista (li) en la sección de Equipos.
+	//section[@id = "equipos"]/ul/li
+
+7. Selecciona todos los elementos de lista (li) en la sección de Pilotos.
+	//section[@id = "pilotos"]/ul/li
+
+8. Selecciona el primer enlace de navegación en el menú.
+	//a[@href = "#inicio"]
+
+9. Selecciona el segundo título de sección (h2) en la página.
+	//main/section[2]/h2
+
+10. Selecciona el tercer elemento de lista (li) en la sección de Equipos.
+	//main/section[2]/ul/li[3]
+
+

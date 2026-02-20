@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <elemento1>Contenido del elemento 1</elemento1>
+    <elemento2>Contenido del elemento 2</elemento2>
+    <elemento3>
+        <subelemento1>Contenido del subelemento 1</subelemento1>
+        <subelemento2>Contenido del subelemento 2</subelemento2>
+    </elemento3>
+</root>

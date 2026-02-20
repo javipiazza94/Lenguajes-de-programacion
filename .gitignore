@@ -1,0 +1,11 @@
+# Ignore large datasets
+*IMDB Dataset.csv
+
+# Ignore secrets and API keys
+PYTHON/ejercicios/Ejercicios_PY/ChatGPT/config.py
+*config.py
+
+# Standard python ignores
+__pycache__/
+*.pyc
+.env

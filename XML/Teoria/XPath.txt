@@ -1,0 +1,17 @@
+XPath (XML Path Language) es un lenguaje de consulta utilizado para navegar y seleccionar datos en documentos XML. XML es un formato de marcado que se utiliza para estructurar y almacenar datos de manera jerárquica, y XPath proporciona una forma de acceder a elementos específicos dentro de un documento XML.
+
+XPath se utiliza comúnmente en programación y procesamiento de datos para realizar las siguientes tareas:
+
+Selección de elementos: XPath permite seleccionar elementos específicos en un documento XML utilizando una variedad de criterios, como nombre de etiquetas, atributos, valores de atributos y ubicación en la jerarquía del documento.
+
+Recorrido de la jerarquía: Puedes usar XPath para navegar por la estructura jerárquica de un documento XML. Esto te permite acceder a elementos anidados y elementos secundarios dentro de un elemento principal.
+
+Filtrado de datos: XPath permite filtrar datos en función de condiciones específicas. Por ejemplo, puedes seleccionar todos los elementos que cumplen con ciertos criterios, como encontrar todos los libros publicados después de cierto año en un archivo XML que almacena información sobre libros.
+
+Extracción de valores: XPath se utiliza para extraer valores de atributos o contenido de texto de elementos XML. Esto es útil cuando deseas recuperar información específica de un documento XML.
+
+Navegación en documentos XML complejos: Cuando se trabaja con documentos XML complejos que contienen múltiples elementos anidados y relaciones complicadas, XPath simplifica la tarea de acceder a datos específicos sin tener que recorrer manualmente todo el documento.
+
+Un ejemplo de una expresión XPath simple podría ser "//libro[@categoria='ciencia']". Esta expresión seleccionaría todos los elementos <libro> que tienen un atributo categoria con el valor "ciencia" en cualquier parte del documento XML.
+
+XPath es ampliamente utilizado en tecnologías web, como XSLT (Extensible Stylesheet Language Transformations) para transformar documentos XML, y en lenguajes de programación como Python, Java y JavaScript para manipular datos XML en aplicaciones y servicios web.

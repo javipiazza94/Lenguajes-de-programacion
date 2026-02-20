@@ -1,0 +1,245 @@
+edad = 29
+nombre = "Javier Puente Piazza"
+altura = 1.75
+s_operativo = True
+nada = None
+lista_peliculas = ["Gladiator", "Interestellar", "El Padrino", "Star Wars el Imperio Contraataca", "Atrapalo Como Puedas"]
+tupla_isla = ("cuerdas", "navaja", "cantimplora")
+dict_movil = {"marca": "Samsung", "anio": 2023}
+lista_examen = [edad, nombre, altura, s_operativo, nada, lista_peliculas, tupla_isla, dict_movil]
+lon_lista_examen = len(lista_examen)
+lon_lista_examen
+
+
+#1
+res21 = lista_examen[5][0]
+res22 = lista_examen[6][2]
+res23 = lista_examen[7]["marca"][4:]
+
+#2
+for i, elemento in enumerate(lista_examen):
+    if i % 2 != 0:  # Si el índice es impar
+        print(f"Posición {i} - Elemento: {elemento}")
+        
+#########################################################    
+print()
+
+for i, elemento in reversed(list(enumerate(lista_examen))):
+        print(f"Posición {i} - Elemento: {elemento}")
+
+#########################################################    
+print()
+for i, elemento in enumerate(lista_examen):
+    if isinstance(elemento, (tuple, dict, list)): #Metodo que permite ver si es una coleccion o no
+        print(f"Posición {i} - Elemento: {elemento}")
+
+
+#3
+ #Tengo que usar una variable auxiliar
+pelis_borradas = []  
+peliculas = []
+
+while len(lista_peliculas) > 2:
+    pelicula_eliminada = lista_peliculas.pop()
+    print(pelicula_eliminada)
+    pelis_borradas.append(pelicula_eliminada)
+    
+print(lista_peliculas)
+print(pelis_borradas)
+
+########################################################################################################
+
+#1
+volumen = int(input('Introduzca el volumen del préstamo: '))
+interes_anual = float(input('Introduzca el interés anual del préstamo (en porcentaje): '))
+plazos_anios = int(input('Introduzca el plazo en años del préstamo: '))
+
+interes_mensual = interes_anual / (12 * 100)  # Convierte la tasa de interés anual a mensual y en decimal
+n = plazos_anios * 12  # Convierte el plazo en años a meses
+
+cuota = volumen * ((interes_mensual * (1 + interes_mensual) ** n) / ((1 + interes_mensual) ** n - 1))
+
+print(f'La cuota mensual del préstamo es: {cuota:.2f}')
+
+#2
+def calculadora_hip(volumen: int, interes_anual: float, anios: int):
+    interes_mensual = interes_anual / (12 * 100)  # Convierte la tasa de interés anual a mensual y en decimal
+    n = anios * 12  # Convierte el plazo en años a meses
+    cuota = volumen * ((interes_mensual * (1 + interes_mensual) ** n) / ((1 + interes_mensual) ** n - 1))
+    return  round(cuota, 2)
+
+x = calculadora_hip(300000, 5, 30)
+
+#3
+res_cuota = calculadora_hip(300000, 4, 25)
+res_cuota
+
+#5
+res_porcentaje = gasto_vivienda(1800, (300000, 4, 25))
+res_porcentaje
+
+#4
+def gasto_vivienda(ingreso: int, lista_hip: list[:3]):
+    cuota_hipoteca = calculadora_hip(*lista_hip)
+    porcentaje_gasto_vivienda = (cuota_hipoteca / ingreso)
+    return round(porcentaje_gasto_vivienda, 2)
+
+x = gasto_vivienda(3000, (300000, 4, 25))
+
+#6
+def calculadora_hip(volumen: int, interes_anual: float, anios: int) -> float:
+    """
+    Calcula la cuota mensual de un préstamo hipotecario utilizando la fórmula del sistema de amortización francés.
+
+    Args:
+        volumen (int): El volumen del préstamo hipotecario.
+        interes_anual (float): La tasa de interés anual expresada en porcentaje.
+        anios (int): El plazo del préstamo en años.
+
+    Returns:
+        float: La cuota mensual resultante del préstamo.
+
+    Examples:
+        >>> calculadora_hip(100000, 5.0, 30)
+        536.82
+    """
+    interes_mensual = interes_anual / (12 * 100)  # Convierte la tasa de interés anual a mensual y en decimal
+    n = anios * 12  # Convierte el plazo en años a meses
+    cuota = volumen * ((interes_mensual * (1 + interes_mensual) ** n) / ((1 + interes_mensual) ** n - 1))
+    return round(cuota, 2)
+
+
+
+def gasto_vivienda(ingreso: int, lista_hip: list[3:]) -> float:
+    """
+    Calcula la cuota del ingreso que se destina al gasto en vivienda basado en una lista de valores hipotecarios expresada de 0 a 1.
+
+    Args:
+        ingreso (int): El ingreso mensual del individuo.
+        lista_hip (list): Una lista que contiene información sobre la hipoteca, limitada a 3 elementos, que debe incluir:
+            - El volumen del préstamo hipotecario.
+            - La tasa de interés anual expresada en porcentaje.
+            - El plazo del préstamo en años.
+
+    Returns:
+        float: El porcentaje del ingreso mensual destinado al gasto en vivienda.
+
+    Examples:
+        >>> gasto_vivienda(5000, [100000, 5.0, 30])
+        10.74
+    """
+    cuota_hipoteca = calculadora_hip(*lista_hip)
+    porcentaje_gasto_vivienda = (cuota_hipoteca / ingreso)
+    return round(porcentaje_gasto_vivienda, 2)
+
+
+
+#######################################################################################################################
+
+#1
+class Humano:
+    mamifero = True
+    
+    def __init__(self, edad: int, altura: float, nombre: str, ojos: int = 2):
+        self.edad = edad
+        self.altura = altura
+        self.nombre = nombre
+        self.ojos = ojos
+
+    def cumplir_edad(self):
+        if self.edad==79:
+            self.altura -= self.altura*0.1
+            return f'Felices {self.edad+1} años!'
+        self.edad = self.edad+1
+        return f'Felices {self.edad+1} años!' 
+    
+    def registro_nombre(self, nuevo_nombre:str):
+        self.nombre=nuevo_nombre
+    
+#Pruebas de clase
+Pepe = Humano(79, 1.78, 'Pepe', 2)
+cumpleaños = Pepe.cumplir_edad()
+Pepe.registro_nombre("Rodolfo")
+print(Pepe.altura)
+print(cumpleaños)
+Pepe.nombre
+
+#2
+lista = lista_examen
+humano_1 = Humano(lista[0]*2, lista[2]-lista[2]*0.1, 'Manuel', 2)
+print(humano_1.edad)
+print(humano_1.altura)
+
+#3 
+humano_2 = Humano(lista[0]*2, lista[2]-lista[2]*0.1, 'Cojoncio', 2)
+#Le cambiamos el nombre
+humano_2.registro_nombre("Goku")
+humano_2.nombre
+
+#Le hacemos cumplir la edad 22 veces hasta llegar a 80
+
+# Utilizar un bucle while para hacer que el humano cumpla años hasta llegar a la edad objetivo
+while humano_2.edad < 80:
+    print(humano_2.cumplir_edad())  # Llamada a la función cumplir_edad
+    if humano_2.edad == 80
+    break
+
+humano_2.altura
+
+#4 
+class Humano:
+    """
+    Clase que representa a un ser humano.
+
+    Attributes:
+        mamifero (bool): Indica si los humanos son mamíferos (siempre True).
+        edad (int): La edad del humano.
+        altura (float): La altura del humano en metros.
+        nombre (str): El nombre del humano.
+        ojos (int): La cantidad de ojos del humano (predeterminado: 2).
+
+    Methods:
+        cumplir_edad(): Aumenta la edad del humano en 1. Si la edad es 79, reduce la altura en un 10%.
+        registro_nombre(nuevo_nombre: str): Cambia el nombre del humano por el nuevo nombre proporcionado.
+
+    """
+    mamifero = True
+    
+    def __init__(self, edad: int, altura: float, nombre: str, ojos: int = 2):
+        """
+        Inicializa una instancia de la clase Humano.
+
+        Args:
+            edad (int): La edad del humano.
+            altura (float): La altura del humano en metros.
+            nombre (str): El nombre del humano.
+            ojos (int): La cantidad de ojos del humano (predeterminado: 2).
+        """
+        self.edad = edad
+        self.altura = altura
+        self.nombre = nombre
+        self.ojos = ojos
+
+    def cumplir_edad(self) -> str:
+        """
+        Aumenta la edad del humano en 1. Si la edad es 79, reduce la altura en un 10%.
+
+        Returns:
+            str: Un mensaje de felicitación por cumplir años.
+        """
+        if self.edad == 79:
+            self.altura -= self.altura * 0.1
+            return f'Felices {self.edad + 1} años!'
+	self.edad = self.edad+1
+        return f'Felices {self.edad + 1} años!'
+
+    def registro_nombre(self, nuevo_nombre: str):
+        """
+        Cambia el nombre del humano por el nuevo nombre proporcionado.
+
+        Args:
+            nuevo_nombre (str): El nuevo nombre del humano.
+        """
+        self.nombre = nuevo_nombre
+
+
