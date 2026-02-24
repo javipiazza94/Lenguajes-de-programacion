@@ -31,6 +31,13 @@ Colección de scripts, proyectos y apuntes sobre Python.
 - Ejemplos de estructuras de datos estándar (tuplas, diccionarios, sets).
 - Proyectos de complejidad media (Pokedex básica, juegos por consola, etc.).
 
+### `SQL-PLSQL/`
+Contiene apuntes, ejercicios prácticos, esquemas y bases de datos para el aprendizaje de SQL.
+- Apuntes y recursos de un "Curso SQL" completo.
+- Scripts de creación y populación de distintas Bases de Datos de ejemplo (Sakila, Netflix, etc.).
+- Ejercicios prácticos con consultas variadas, subconsultas y CTEs.
+- Modelado y diseño Relacional / Entidad-Relación (diagramas `.dia`, `.mwb`).
+
 ### `XML/`
 Ejercicios de marcado y estructuración de datos con XML.
 - Ejemplos de DTDs y esquemas de validación.
